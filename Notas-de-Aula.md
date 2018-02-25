@@ -2,7 +2,7 @@
 
 **Programação de computadores:**
 
-Notas de aula de curso mininstrado para o segundo ano de Engenharia, incluindo lógica de programação e C# introdutório.
+Notas de aula de curso mininstrado para o segundo ano de Engenharia, incluindo lógica de programação e C++ introdutório.
 
 [Aula 0](http://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxmYWJpb2xhbWFyaWJlaXJvfGd4OjcxZGI1OGU1OTE3ODJlOTQ) - Introdução.
 
